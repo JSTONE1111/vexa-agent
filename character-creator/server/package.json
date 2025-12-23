@@ -9,7 +9,7 @@
     "typescript": "^5.0.0"
   },
   "dependencies": {
-    "@langchain/core": "^0.3.26",
+    "@langchain/core": "^0.3.80",
     "@langchain/openai": "^0.3.16",
     "@sqlitecloud/drivers": "^1.0.354",
     "axios": "^1.7.9",
